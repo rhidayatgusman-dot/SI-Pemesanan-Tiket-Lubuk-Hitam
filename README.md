@@ -45,3 +45,17 @@ Rahmat Hidayat Gusman
 Lulusan S1 Sistem Informasi Universitas Metamedia.
 
 GitHub: https://github.com/rhidayatgusman-dot/SI-Pemesanan-Tiket-Lubuk-Hitam
+
+
+## Instalasi Storage
+
+Setelah melakukan instalasi dependency dan konfigurasi
+database, jalankan perintah berikut:
+
+```bash
+php artisan storage:link
+```
+
+Perintah ini diperlukan agar gambar yang tersimpan
+di `storage/app/public` dapat diakses melalui website
+melalui direktori `public/storage`.
